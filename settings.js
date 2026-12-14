@@ -1,17 +1,17 @@
 /* My Moto Log - THIS FAMILY'S SETTINGS.
-   Everything that changes from one family's copy to the next is in this one file.
+   Everything that changes from one family's copy to the next is in this file (the icon label is in manifest.webmanifest).
    The other files are the same for every family, so a fix lands for all of them.
-   No person's name goes in here: the title's name is typed on each phone and stays there. */
+   The only person's name in the app's files is the title's first name below. */
 (function (root) {
   root.MML_SETTINGS = {
     family: 'kpm',
 
-    /* the landing page: the letters, drawn as shapes (original lettering, style A "block with a stripe") */
+    /* the landing page: the letters, drawn as flat black shapes (lettering B, drawn to match this family's own picture) */
     /* the title on the home page: "<name>'s Moto Log", shown from the first open with nothing to type.
        A name typed on a phone (tap the title) is kept on that phone and wins over this one. */
     name: 'Kaiden',
     letters: 'KPM',
-    mark: '<svg class="mark" viewBox="0 0 300 100" role="img" aria-label="KPM"><defs><clipPath id="box"><rect x="0" y="0" width="300" height="100"/></clipPath><clipPath id="kbox"><rect x="24" y="0" width="60" height="100"/></clipPath></defs><g fill="none" stroke="#0b0b0b" stroke-width="24" stroke-linejoin="miter" stroke-miterlimit="8" clip-path="url(#box)"><path d="M12 0V100"/><g clip-path="url(#kbox)"><path d="M90 -14L18 62M40 34L86 112"/></g><path d="M112 100V12H172V66H112"/><path d="M212 100V0M288 100V0"/><path d="M214 -12L250 58L286 -12" stroke-width="22"/></g><rect x="0" y="46" width="300" height="6" fill="#ff6a13"/></svg>',
+    mark: '<svg class="mark" viewBox="0 0 300 100" role="img" aria-label="KPM"><path fill="#0b0b0b" fill-rule="evenodd" d="M8.8 0L33.2 0L33.2 37.5L65.1 0L92.7 0L53.9 49.1L94.7 100L70.3 100C68.68 100 65.03 99.21 64 98L33.4 62.2L33.2 62.2L33.2 100L8.8 100ZM101.6 0L147.8 0C166.81 0 179.8 14.38 179.8 33.1C179.8 51.55 166.64 66.3 147.8 66.3L124.8 66.3L124.8 100L101.6 100ZM124.8 20.8L146.8 20.8C153.65 20.8 158.5 26.65 158.5 33.5C158.5 40.44 152.27 45.9 145.8 45.9L124.8 45.9ZM186.6 0L210.1 0L238.8 47.8L266.2 0L291.2 0L247.9 79L231.1 79L210.1 45.6L210.1 100L186.6 100ZM291.2 22.1L291.2 100L267.1 100L267.1 63.7Z"/></svg>',
 
     /* the bike line a new log starts with (each phone can edit its own) */
     bike: '2022 KTM 85 SX, big wheel',
